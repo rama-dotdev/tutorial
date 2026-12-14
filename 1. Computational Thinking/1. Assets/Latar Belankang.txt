@@ -1,0 +1,117 @@
+Computational Thinking
+
+Latar Belakang
+Kenapa kita harus punya kemampuan berpikir secara komputasional
+- Computational Thinking menjadi salah satu Skill Abad 21
+- Skor PISA (Programme for International Students Assessment)
+- Studi yang diselenggarakan oleh OECD (Organization for Economic Co-Operation and Development) untuk mengukur tingkat literasi dasar siswa usia 15 tahun dalam membaca, matematika dan sains. Dilaksanakan sejak 2000 dan Indoneisa dilaksanakan di 2018 dengan 399 satuan Pendidikan dengan 12.098 siswa. Dan dilaksanakan 2022. (New data on adult skill from Indonesia 2016)
+Akibatnya:
+	- Keahlian dasar tenaga kerja sangat rendah
+	- Di bandingkan dengan negara Denmark, lulusan Pendidikan tinggi Indonesia setara dengan lulusan SMA Denmark.
+- Communication Skills Map | Communication Skills Comstallation Unesco
+- High Order Thinking Skill (Bloom's Taxonomy)
+- Industri 4.0
+- Kuriklum Merdeka
+
+Definisi CT
+adalah proses berpikir yang terjadi saat kita menformulasikan persoalan, dan berstrategi untuk menentukan/memilih solusi yang paling efektif, efisien, dan optimal (Wikipedia)
+
+kemampuan untuk berpikir, dengan memanfaatkan teknologi/computer sebagai alat bantunya
+
+CONTOH
+
+CT mendorong kita untuk mempertanyakan....
+- Bisakah sebuah persoalan diselesaikan dengan lebih mudah oleh manusia atau computer?
+- Apakah ada pola antara persoalan yang dihadapi dan persoalan serupa yang sudah pernah diatasi sebelumnya?
+- Bagaimana sebuah data bisa disusun sedekimikan rupa untuk menyelesaikan persoalan?
+- Bagaimana kita bisa membuat sousi yang umm dari sebuah persoalan, dengan input yang beragam (dinamis)?
+- Apa saja langkah-langkah runut yang bisa kita gunakan untuk menyelesaikan persoalan yang dihadapi?
+- Seperti apa strategi komputasi yang bisa kita gunakan?
+- Apa saja keterbatasan, kompromi, dan kendala yang dihadapi Ketika kita menyelesaikan persoalan?
+
+Elemen-elemen CT
+- Decomposing
+- Abstraction
+- Pattern Recognition
+- Algorithms
+
+Latihan CT
+- Latihan problem solving
+- Analisis Data
+- Modeling & simulasi
+- Programming
+
+Bebras
+International Challange of Informatics and Computational Thinking
+- Bebras Internasional: https://bebras.org
+- Bebras Indonesia: http://bebras.or.id
+- Download soal-soal: http://bebras.or.id/v3/permbahasan-soal
+
+
+Coding Challange
+- https://codewars.com
+- https://leetcode.com
+- https://hackerrank.com
+- https://codechef.com
+
+Kesimpulan
+- CT adalah komampua bepikir fundamental
+- CT adalah proses berpikir menuju solusi
+- CT adalah konseptualisasi, bukan programming
+	Namun, "First, Solve the Problem, then Write the Code!"
+- CT bisa diterapkan di semua bidang
+	- Bidang IT: menghasilkan solusi terprogram
+	- Bidan no-IT: "mendekatkan", jika solusinya membutuhkan komputasi
+- CT adalah literasi (membaca, menulis, dan berbicara)
+- CT harus dilatih, tidak bisa hanya dipelajari
+
+
+
+Komponent-komponent CT (AADP)
+4 Cornerstones of CT 
+- Decomposing
+	Memecah masalah/system yang kompleks, menjadi bagian kecil yang lebih mudah dikelola 
+- Abstraction
+	Fokus pada bagian yang penting saja, abaikan detail yang tidak relevan
+- Pattern Recognition
+	Mencari & menganali kesamaan diantara dan di dalam masalah yang ada
+- Algorithms
+	Membuat langkah-langkah yang runut atau aturan yang harus diikuti sebagai solusi dari permasalahan
+
+
+- Decompositon
+	- Memecah masalah/system yang kompleks, menjadi bagian kecil yang lebih mudah dikelola
+	- Biasanya menjadi tahap awal dari CT
+	- Disebut juga dengan "Device and Conquer"
+
+Kenapa Penting:
+- Lebih mudah menyelesaan problem yang kecil
+- Membuat kolaborasi menjadi efisien ketik di dalam tim
+- Mempermudah debugging dan testing
+- Tahapan perancangan algoritma akan menjadi lebih detail
+
+Contoh:
+
+- Abstraction
+	- Proses unuk mengidentifikasi bagian/karakteristik paling penting pada sebuah masalah
+	- Fokus pada bagian yang penting saja, abaikan detail yang tidak relevan
+	- Membuat representasi dari masalah agar mudah diatasi
+
+
+Kenapa peting
+- Terlalu focus pada detail yang tidak penting akan membuat proses problem solving menjadi rumit
+- Tujuan dibalik abstraksi adalah untuk menyembunyikan kerumitan dan meningkatkan focus dari aspek penting pada masalah
+- Contoh: saat kita baru belajar mengendarai mobil, kita hanya perlu focus pada bagaimana caranya akselesari dan - berhenti, tidak usah direpotkan dengan detail mesin dan lainnya.
+
+
+Pattern Recognitin
+	- Sebuah skill untuk mengenali kemiripan dan perbedaan antar objek maupun konsep
+	- Kemampuan untuk menganalisis dan mengindentifikasi karakteristik dari bagian-bagian masalah yang sudah terdekomposisi
+	- Skill yang sangat penting untuk problem solving karena membantu mengidentifikasi solusi yang bisa digunakan Kembali untuk masalah yang serupa
+	- Menghindari duplikasi
+
+
+Algorithm Design
+	- Sebuah metode untuk menyelesaikan persoalan yang terdiri dari serangkaian unstruksi yang sudah terdefinisi
+	- Kemampuan untuk Menyusun langkah-langkah yang runut untuk menyelesaikan persoalan
+	- Termasuk juga saat memeriksa dan menganalisis algoritma yang sudah ada dan memperbaiki efisiensinya
